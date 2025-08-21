@@ -1,0 +1,41 @@
+class Main {
+  public static void main(String[] args) {
+
+    System.out.println("Hello world!");
+
+    int age = 15;
+    int grade = 10;
+    int born = 2010;
+
+    double pi = 3.14;
+    double time = 8.56;
+    double percentage = 100.00;
+
+    boolean attendence = true;
+    boolean goodgrades = true;
+    boolean likeSoccer = false;
+
+    System.out.println(500/5);
+    System.out.println(10*60);
+    System.out.println(1948%5);
+
+    System.out.println("All odd numbers");
+    for (int i = 1; i < 100; i+=2) {
+      System.out.print(i);
+      System.out.print("-");
+    }
+    System.out.println(".");
+    System.out.println("Multiples of 3");
+    for (int x = 3; x <100; x+=3) {
+      System.out.print(x);
+      System.out.print("-");
+    }
+    System.out.println(".");
+    System.out.println("All numbers ending in 0");
+    for (int z = 1000; z > 0; z-=10) {
+    System.out.print(z); 
+    System.out.print("-");
+    }
+
+  }
+}
